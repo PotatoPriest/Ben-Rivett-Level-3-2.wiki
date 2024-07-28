@@ -1,3 +1,6 @@
 Welcome to the Ben-Rivett-Level-3-2 wiki!
 Achievment standards:
-[AS91901](https://github.com/PotatoPriest/Ben-Rivett-Level-3-2/wiki/AS_91901)
+[AS91901](https://github.com/PotatoPriest/Ben-Rivett-Level-3-2/wiki/AS-91901)
+[AS91903](https://github.com/PotatoPriest/Ben-Rivett-Level-3-2/wiki/AS-91903)
+[AS91906](https://github.com/PotatoPriest/Ben-Rivett-Level-3-2/wiki/AS-91906)
+[AS91909](https://github.com/PotatoPriest/Ben-Rivett-Level-3-2/wiki/AS-91909)
