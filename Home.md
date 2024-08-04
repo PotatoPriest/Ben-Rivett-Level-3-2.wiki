@@ -1,4 +1,4 @@
-Welcome to the Ben-Rivett-Level-3-2 wiki!
+This Wiki will explain everything you need to know about the game and it will have everything related to the assignment.
 
 # Contents:
 ### Achievment standards:
